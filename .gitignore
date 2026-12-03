@@ -1,0 +1,15 @@
+venv/
+.venv/
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+datasets/
+backend/uploads/
